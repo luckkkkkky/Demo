@@ -1,0 +1,23 @@
+PODS:
+  - LlamaFrameworkBinary (7472.0.0)
+  - SnapKit (5.7.1)
+
+DEPENDENCIES:
+  - LlamaFrameworkBinary (from `Vendor/LlamaFrameworkBinary`)
+  - SnapKit
+
+SPEC REPOS:
+  trunk:
+    - SnapKit
+
+EXTERNAL SOURCES:
+  LlamaFrameworkBinary:
+    :path: Vendor/LlamaFrameworkBinary
+
+SPEC CHECKSUMS:
+  LlamaFrameworkBinary: b4504dacf001fe05bf55c14770e54716132a3f3c
+  SnapKit: d612e99e678a2d3b95bf60b0705ed0a35c03484a
+
+PODFILE CHECKSUM: 32868c99f84fd6e25f79f8584ef112ae7ec6ec34
+
+COCOAPODS: 1.16.2

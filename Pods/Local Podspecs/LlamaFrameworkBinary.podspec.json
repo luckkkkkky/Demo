@@ -1,0 +1,20 @@
+{
+  "name": "LlamaFrameworkBinary",
+  "version": "7472.0.0",
+  "summary": "Official llama.cpp XCFramework binary release",
+  "homepage": "https://github.com/ggml-org/llama.cpp",
+  "license": {
+    "type": "MIT"
+  },
+  "authors": {
+    "ggml-org": "opensource@ggml.ai"
+  },
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "path": "."
+  },
+  "vendored_frameworks": "llama.xcframework",
+  "preserve_paths": "llama.xcframework"
+}
